@@ -2,7 +2,7 @@
   --ink: #2d3031;
   --muted: #5c6164;
   --line: #e4e2de;
-  --paper: #faf8f5;
+  --paper: #ffffff;
   --card: #ffffff;
   --accent: #2d3031;
   --max: 68rem;
@@ -277,3 +277,33 @@ footer {
 .details-body .offer-price { margin: 0 0 0.6rem; }
 .details-body .note { color: var(--muted); font-size: 0.92rem; }
 .details-body .offer-img { width: 100%; height: auto; border-radius: 6px; margin: 0 0 1rem; }
+
+
+.social-icons {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+.social-icons a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #2d3031;
+  margin: 0 10px;
+  text-decoration: none;
+  transition: all 0.2s;
+}
+
+.social-icons a:hover {
+  filter: brightness(120%);
+  text-decoration: none;
+}
+
+.social-icons svg {
+  height: 20px;
+  width: auto;
+  display: block;
+}
